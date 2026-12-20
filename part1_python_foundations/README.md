@@ -6,7 +6,7 @@ Pandas is used only to read the CSV files.
 ## Install and run
 
 1. Open `part1_python_foundations.ipynb` in Google Colab.
-2. Upload the `data/` folder (it contains the 5 CSV files) to the Colab files area.
+2. Upload the `Data/` folder (it contains the 5 CSV files) to the Colab files area.
 3. Install the requirement: `pip install -r requirements.txt` (Colab already has pandas).
 4. Choose **Runtime -> Restart and run all**. The notebook runs top to bottom with no external call.
 
@@ -15,12 +15,12 @@ The random seed is set to 42.
 ## Data note
 
 The data is synthetic (made by the programme team), not real market data.
-The CSV files are in `data/`.
+The CSV files are in `Data/`.
 
 ## Files
 
 - `part1_python_foundations.ipynb`: the notebook (code and written explanations)
-- `data/`: `prices_daily.csv`, `posts.csv`, `sentiment_lexicon.csv`, `modifiers.csv`, `coins.csv`
+- `Data/`: `prices_daily.csv`, `posts.csv`, `sentiment_lexicon.csv`, `modifiers.csv`, `coins.csv`
 - `requirements.txt`
 
 The written interpretations are in the Markdown cells of the notebook.
