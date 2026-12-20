@@ -106,3 +106,5 @@ Lag columns are created with `groupby("symbol").shift()`. Checks that passed:
 | prices_daily.csv (valid price rows, ISO text dates, day_no) | 4,300 |
 | daily_sentiment.csv (every coin-day with at least one human English post; the 3-post rule is applied later) | 4,245 |
 | posts_scored.csv (one row per English post and mentioned coin, no MARKET rows) | 28,083 |
+
+Author: Samuvel A
