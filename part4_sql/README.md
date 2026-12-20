@@ -276,3 +276,5 @@ whether the small 0.045 could be chance.
 
 **Recommendation.** Do not use daily mood as a trading signal, and always remove bot-like posts before
 using any sentiment score.
+
+Author: Samuvel A
