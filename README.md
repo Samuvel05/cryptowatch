@@ -1,1 +1,10 @@
-# cryptowatch
+# CryptoWatch
+
+Sentiment vs price study for 8 coins.
+
+## Data note
+The data is synthetic (made by the programme team), not real market data.
+Each Part keeps its own copy in its `data/` folder.
+
+## Parts
+- [Part 1: Python Foundations](part1_python_foundations/)
