@@ -73,3 +73,5 @@ The written interpretations are in the Markdown cells of the notebook.
 - Unit errors are rescaled only when the fixed value is close to the coin's median; otherwise the row is dropped.
 - Bot-like posts are flagged, not deleted, so Part 2 can compare them with other posts.
 - The rule can flag a genuine new user with few followers (false positive) and miss an old bot account.
+
+Author: Samuvel A
