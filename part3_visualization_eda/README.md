@@ -87,3 +87,5 @@ Saved charts: `a_rebased_prices.png`, `b_post_volume.png`, `c_distributions.png`
   In every variant the same-day link is four to five times larger than the lead.
 
 The written interpretation under each chart is in the Markdown cells of the notebook.
+
+Author: Samuvel A
